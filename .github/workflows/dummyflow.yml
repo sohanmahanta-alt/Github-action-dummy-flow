@@ -1,0 +1,24 @@
+name: CI CD
+on: [push]
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone code
+        run: echo "Cloning code base"
+  build:
+    runs-on: ubuntu-lates
+    steps:
+      - name: build code
+        run: echo "Bulding the code base"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test code
+        run: echo "Testing the code"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying the application
+        run: echo "Deplying the application"
