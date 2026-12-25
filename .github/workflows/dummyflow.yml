@@ -8,7 +8,7 @@ jobs:
       - name: Clone code
         run: echo "Cloning code base"
   build:
-    runs-on: ubuntu-lates
+    runs-on: ubuntu-latest
     steps:
       - name: build code
         run: echo "Bulding the code base"
